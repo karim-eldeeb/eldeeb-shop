@@ -117,6 +117,7 @@ nav ul li a:hover {
     nav {
         flex-direction: column;
         justify-content: center;
+        align-items: center;
         gap: 15px;
 
     }
@@ -136,12 +137,25 @@ nav ul li a:hover {
         width: 80%;
     }
 
+    .content .text {
+        text-align: center;
+    }
+
+    .content .text h2 {
+        font-size: 24px;
+    }
+
+    .content .text p {
+        font-size: 13px;
+    }
+
+
     .content .image img {
-        width: 240px;
+        width: 190px;
     }
 
     body::after {
-        clip-path: circle(50% at bottom);
+        clip-path: circle(35% at bottom);
     }
 
 }
